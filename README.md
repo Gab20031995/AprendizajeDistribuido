@@ -1,3 +1,7 @@
+<img width="285" height="161" alt="image" src="https://github.com/user-attachments/assets/b7692f7b-cbf3-49ee-8ee3-8546471b6331" />
+
+
+
 # Tarea 2: Aprendizaje Distribuido para Computer Vision
 
 **LEAD University**
