@@ -1,8 +1,14 @@
 # Tarea 2: Aprendizaje Distribuido para Computer Vision
 
 **LEAD University**
+
+
 **Profesor:** Johansell Villalobos Cubillo
+
+
 **Estudiante:** Luis Gabriel Corrales Mora
+
+
 **Fecha:** Junio, 2026
 
 ---
